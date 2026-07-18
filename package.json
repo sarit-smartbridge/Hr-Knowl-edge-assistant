@@ -1,0 +1,8 @@
+{
+  "name": "hr-knowledge-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {"dev":"next dev --port 3010","build":"next build","start":"next start --port 3010","check-types":"tsc --noEmit"},
+  "dependencies": {"@zaby-ai/aiui-react":"^0.1.2","@zaby-ai/sdk":"^0.1.1","next":"16.2.6","react":"19.2.6","react-dom":"19.2.6"},
+  "devDependencies": {"@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"6.0.3"}
+}
